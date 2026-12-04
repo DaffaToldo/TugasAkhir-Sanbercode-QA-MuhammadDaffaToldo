@@ -37,6 +37,7 @@ class DirectoryPage {
     submitSearch() {
         cy.get(this.searchButton).click()
     }
+    
     submitSearchAndWait() {
         cy.intercept('GET', '**/api/v2/directory/employees*').as('getEmployees')
         cy.get(this.searchButton).click()
