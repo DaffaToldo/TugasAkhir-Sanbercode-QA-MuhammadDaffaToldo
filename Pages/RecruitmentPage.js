@@ -120,6 +120,7 @@ class RecruitmentPage {
             cy.log('RES: ' + JSON.stringify(response.body))
         })
     }
+    
     saveRejectedUpdate() {
         cy.intercept('PUT', '**/recruitment/candidates/*/reject').as('reject')
         cy.get(this.updateStatusButton).click()
